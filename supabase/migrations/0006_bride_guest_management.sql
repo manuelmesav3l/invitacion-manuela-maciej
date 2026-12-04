@@ -209,3 +209,9 @@ select 'Laura Bernal', '312 7671838', 0, 'f46aac866420'
 where not exists (
   select 1 from guests where name = 'Laura Bernal' or phone = '312 7671838'
 );
+
+insert into guests (name, phone, max_companions, token)
+select 'Konstancja', '+17863522316', 0, '1631451c054c'
+where not exists (
+  select 1 from guests where name = 'Konstancja' or phone = '+17863522316'
+);
